@@ -76,7 +76,7 @@ openssl rsa -in rsa_private_key.pem -pubout -out rsa_public_key.pem
 
 #### HTTP Request
 
-生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+生产环境`API`地址：[https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
@@ -144,7 +144,7 @@ timestamp： 当前时间戳毫秒转换成字符串
 
 #### HTTP Request
 
-生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+生产环境`API`地址：[https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
@@ -234,7 +234,7 @@ timestamp： 当前时间戳单位为毫秒转换成字符串
 
 #### HTTP Request
 
-生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+生产环境`API`地址：[https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
@@ -337,7 +337,7 @@ timestamp： 当前时间戳单位为毫秒转换成字符串
     "sign": "i24t857ix3027CPiuQ+getyC7u3pJHcL/m5NiPUQwmv5XkOEdrDnckoblGXIbdO2hgjpJDg47Lbq/YoKu+NiJHGJTwu10CAYDRzyiimBfLsP9yNdnFxJLTUEfOKPSXupJdceMZL8WXF4XkMpwHCrUqhekyM+aVLDHsfROKf3uP+zdjJ++9Z//3Xukg57OBvspYGPqpgIY5fOmALiXs3DgZTdXRYYN6MBRUR3NEd1lb4dSO1AjAGkahhIjGqwaeqSO6YAcfwoj9Be48QS9CurfVxZ9xM8FvbPzPsa2W8kHG7q+Cji4NTk243LJyrQ9QFRpTDUTo5JNrJ1vne/2js8kg==",
     "timestamp": "1725432397796",
     "data": {
-       "payUrl": "https://tpay.chain***.com/#/?orderId=1744634767162970DbVyK&key=411e0fee1622f47afe5c4e20750a3bb5",
+       "payUrl": "https://tpay.***.com/#/?orderId=1744634767162970DbVyK&key=411e0fee1622f47afe5c4e20750a3bb5",
         "platOrderId": "1744634767162970DbVyK",
         "orderId": "1744634767162970DbVyK",
         "amount": 1,
@@ -368,7 +368,7 @@ timestamp： 当前时间戳单位为毫秒转换成字符串
 
 #### HTTP Request
 
-生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+生产环境`API`地址：[https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
@@ -532,7 +532,7 @@ timestamp： 当前时间戳毫秒转换成字符串
 
 #### HTTP Request
 
-生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+生产环境`API`地址：[https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
@@ -611,7 +611,7 @@ timestamp： 当前时间戳毫秒转换成字符串
 
 `API`地址：
 
-[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+[https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 #### 5.2.2. 沙盒环境
 
