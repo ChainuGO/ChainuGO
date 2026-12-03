@@ -14,11 +14,11 @@ The unique identifier verifies the partner's identity. Different partners config
 
 Production environment management platform:
 
-[https://admin.chainugo.com/](https://admin.chainugo.com/)
+[https://admin.chain***.com/](https://admin.chain***.com/)
 
 Sandbox environment management platform:
 
-[https://testnet.chainugo.com/](https://testnet.chainugo.com/)
+[https://testnet.chain***.com/](https://testnet.chain***.com/)
 
 #### Get API key:
 
@@ -74,9 +74,9 @@ Interface sandbox environment docking, joint debugging, and drills. The interfac
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 > POST ： `/user/create`
 
@@ -89,7 +89,7 @@ Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://tes
 Example
 
 ```bash
-curl --location 'https://testnet.chainugo.com/sdk/user/create' \
+curl --location 'https://testnet.chain***.com/sdk/user/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -142,9 +142,9 @@ Return data instance:
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 > POST ： `/wallet/create`
 
@@ -180,7 +180,7 @@ chain ID
 Example
 
 ```bash
-curl --location 'https://testnet.chainugo.com/sdk/user/create' \
+curl --location 'https://testnet.chain***.com/sdk/user/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -228,9 +228,9 @@ Example
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 > POST ： `/user/order/create`
 
@@ -282,7 +282,7 @@ Token 类型
 Request example:
 
 ```bash
-curl --location 'https://testnet.chainugo.com/sdk/user/order/create' \
+curl --location 'https://testnet.chain***.com/sdk/user/order/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -331,7 +331,7 @@ Return instance
     "sign": "i24t857ix3027CPiuQ+getyC7u3pJHcL/m5NiPUQwmv5XkOEdrDnckoblGXIbdO2hgjpJDg47Lbq/YoKu+NiJHGJTwu10CAYDRzyiimBfLsP9yNdnFxJLTUEfOKPSXupJdceMZL8WXF4XkMpwHCrUqhekyM+aVLDHsfROKf3uP+zdjJ++9Z//3Xukg57OBvspYGPqpgIY5fOmALiXs3DgZTdXRYYN6MBRUR3NEd1lb4dSO1AjAGkahhIjGqwaeqSO6YAcfwoj9Be48QS9CurfVxZ9xM8FvbPzPsa2W8kHG7q+Cji4NTk243LJyrQ9QFRpTDUTo5JNrJ1vne/2js8kg==",
     "timestamp": "1725432397796",
     "data": {
-       "payUrl": "https://tpay.chainugo.com/#/?orderId=1744634767162970DbVyK&key=411e0fee1622f47afe5c4e20750a3bb5",
+       "payUrl": "https://tpay.chain***.com/#/?orderId=1744634767162970DbVyK&key=411e0fee1622f47afe5c4e20750a3bb5",
         "platOrderId": "1744634767162970DbVyK",
         "orderId": "1744634767162970DbVyK",
         "amount": 1,
@@ -359,9 +359,9 @@ Return instance
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 > POST ： `/partner/UserWithdrawByOpenID`
 
@@ -421,7 +421,7 @@ Token
 Example
 
 ```bash
-curl --location 'https://testnet.chainugo.com/sdk/partner/UserWithdrawByOpenID' \
+curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -449,7 +449,7 @@ curl --location 'https://testnet.chainugo.com/sdk/partner/UserWithdrawByOpenID' 
 Example:
 
 ```bash
-curl --location 'https://testnet.chainugo.com/sdk/partner/UserWithdrawByOpenID' \
+curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -471,9 +471,9 @@ curl --location 'https://testnet.chainugo.com/sdk/partner/UserWithdrawByOpenID' 
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 > POST ： `/wallet/GetPayChargeRecords`
 
@@ -517,9 +517,9 @@ Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://tes
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 > POST ： `/withdrawal/order/check`
 
@@ -639,11 +639,11 @@ The following information is common to all interfaces and will not be repeated f
 
 #### 5.2.1. Production Environment 
 
-API address: [https://api.chainugo.com/sdk/](https://api.chainugo.com/sdk/)
+API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
 #### 5.2.2. Sandbox environment 
 
-API address: [https://testnet.chainugo.com/sdk/](https://testnet.chainugo.com/sdk/)
+API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
 
 #### 5.2.3. Request public parameters
 
