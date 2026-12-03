@@ -74,7 +74,7 @@ Interface sandbox environment docking, joint debugging, and drills. The interfac
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+Production Environment API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
@@ -142,7 +142,7 @@ Return data instance:
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+Production Environment API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
@@ -228,7 +228,7 @@ Example
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+Production Environment API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
@@ -331,7 +331,7 @@ Return instance
     "sign": "i24t857ix3027CPiuQ+getyC7u3pJHcL/m5NiPUQwmv5XkOEdrDnckoblGXIbdO2hgjpJDg47Lbq/YoKu+NiJHGJTwu10CAYDRzyiimBfLsP9yNdnFxJLTUEfOKPSXupJdceMZL8WXF4XkMpwHCrUqhekyM+aVLDHsfROKf3uP+zdjJ++9Z//3Xukg57OBvspYGPqpgIY5fOmALiXs3DgZTdXRYYN6MBRUR3NEd1lb4dSO1AjAGkahhIjGqwaeqSO6YAcfwoj9Be48QS9CurfVxZ9xM8FvbPzPsa2W8kHG7q+Cji4NTk243LJyrQ9QFRpTDUTo5JNrJ1vne/2js8kg==",
     "timestamp": "1725432397796",
     "data": {
-       "payUrl": "https://tpay.chain***.com/#/?orderId=1744634767162970DbVyK&key=411e0fee1622f47afe5c4e20750a3bb5",
+       "payUrl": "https://tpay.***.com/#/?orderId=1744634767162970DbVyK&key=411e0fee1622f47afe5c4e20750a3bb5",
         "platOrderId": "1744634767162970DbVyK",
         "orderId": "1744634767162970DbVyK",
         "amount": 1,
@@ -359,7 +359,7 @@ Return instance
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+Production Environment API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
@@ -471,7 +471,7 @@ curl --location 'https://***.com/sdk/partner/UserWithdrawByOpenID' \
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+Production Environment API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
@@ -517,7 +517,7 @@ Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 #### HTTP Request
 
-Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+Production Environment API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
@@ -639,7 +639,7 @@ The following information is common to all interfaces and will not be repeated f
 
 #### 5.2.1. Production Environment 
 
-API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
+API address: [https://api.***.com/sdk/](https://api.***.com/sdk/)
 
 #### 5.2.2. Sandbox environment 
 
