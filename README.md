@@ -14,11 +14,11 @@ The unique identifier verifies the partner's identity. Different partners config
 
 Production environment management platform:
 
-[https://admin.chain***.com/](https://admin.chain***.com/)
+[https://***.com/](https://***.com/)
 
 Sandbox environment management platform:
 
-[https://testnet.chain***.com/](https://testnet.chain***.com/)
+[https://***.com/](https://***.com/)
 
 #### Get API key:
 
@@ -76,7 +76,7 @@ Interface sandbox environment docking, joint debugging, and drills. The interfac
 
 Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/user/create`
 
@@ -89,7 +89,7 @@ Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://tes
 Example
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/user/create' \
+curl --location 'https://***.com/sdk/user/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -144,7 +144,7 @@ Return data instance:
 
 Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/wallet/create`
 
@@ -180,7 +180,7 @@ chain ID
 Example
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/user/create' \
+curl --location 'https://***.com/sdk/user/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -230,7 +230,7 @@ Example
 
 Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/user/order/create`
 
@@ -282,7 +282,7 @@ Token 类型
 Request example:
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/user/order/create' \
+curl --location 'https://***.com/sdk/user/order/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -361,7 +361,7 @@ Return instance
 
 Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/partner/UserWithdrawByOpenID`
 
@@ -421,7 +421,7 @@ Token
 Example
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' \
+curl --location 'https://***.com/sdk/partner/UserWithdrawByOpenID' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -449,7 +449,7 @@ curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' 
 Example:
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' \
+curl --location 'https://***.com/sdk/partner/UserWithdrawByOpenID' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -473,7 +473,7 @@ curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' 
 
 Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/wallet/GetPayChargeRecords`
 
@@ -519,7 +519,7 @@ Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://tes
 
 Production Environment API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-Sandbox environment API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+Sandbox environment API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/withdrawal/order/check`
 
@@ -643,7 +643,7 @@ API address: [https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
 #### 5.2.2. Sandbox environment 
 
-API address: [https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+API address: [https://***.com/sdk/](https://***.com/sdk/)
 
 #### 5.2.3. Request public parameters
 
