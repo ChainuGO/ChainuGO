@@ -14,11 +14,11 @@
 
 正式环境管理平台：
 
-[https://admin.chain***.com/](https://admin.chain***.com/)
+[https://***.com/](https://***.com/)
 
 沙盒环境管理平台：
 
-[https://testnet.chain***.com/](https://testnet.chain***.com/)
+[https://***.com/](https://***.com/)
 
 #### 查看`API`密钥：
 
@@ -78,7 +78,7 @@ openssl rsa -in rsa_private_key.pem -pubout -out rsa_public_key.pem
 
 生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-沙盒环境`API`地址：[https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/user/create`
 
@@ -91,7 +91,7 @@ openssl rsa -in rsa_private_key.pem -pubout -out rsa_public_key.pem
 请求实例：
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/user/create' \
+curl --location 'https://***.com/sdk/user/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -146,7 +146,7 @@ timestamp： 当前时间戳毫秒转换成字符串
 
 生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-沙盒环境`API`地址：[https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/wallet/create`
 
@@ -175,7 +175,7 @@ ChainID 清单
 请求实例：
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/user/create' \
+curl --location 'https://***.com/sdk/user/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -236,7 +236,7 @@ timestamp： 当前时间戳单位为毫秒转换成字符串
 
 生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-沙盒环境`API`地址：[https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/user/order/create`
 
@@ -288,7 +288,7 @@ Token 类型
 请求实例：
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/user/order/create' \
+curl --location 'https://***.com/sdk/user/order/create' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -370,7 +370,7 @@ timestamp： 当前时间戳单位为毫秒转换成字符串
 
 生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-沙盒环境`API`地址：[https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/partner/UserWithdrawByOpenID`
 
@@ -425,7 +425,7 @@ Token 类型
 请求实例：
 
 ```bash
-curl --location 'https://testnet.chain***.com/sdk/partner/UserWithdrawByOpenID' \
+curl --location 'https://***.com/sdk/partner/UserWithdrawByOpenID' \
 --header 'key: vratson2i5hjxgkd' \
 --header 'sign: 0592dc64d480fb119d1e07ce06011db8' \
 --header 'clientSign: xxxxxxxxxxxxxxxxx' \
@@ -534,7 +534,7 @@ timestamp： 当前时间戳毫秒转换成字符串
 
 生产环境`API`地址：[https://api.chain***.com/sdk/](https://api.chain***.com/sdk/)
 
-沙盒环境`API`地址：[https://testnet.chain***.com/sdk/](https://testnet.chain***.com/sdk/)
+沙盒环境`API`地址：[https://***.com/sdk/](https://***.com/sdk/)
 
 > POST ： `/wallet/GetPayChargeRecords`
 
@@ -617,7 +617,7 @@ timestamp： 当前时间戳毫秒转换成字符串
 
 `API`地址： 
 
-[https://testnet.chain***.com/](https://testnet.chain***.com/sdk/)
+[https://***.com/](https://***.com/sdk/)
 
 #### 5.2.3. 请求校验头
 
